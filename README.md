@@ -58,7 +58,7 @@ Open `index.html` in Chrome. All 7 play side by side. Click **Choose video** and
 
 - This is the starter pack: captions sit on top of your video. Words behind your head, liquid glass, text on the walls of your room and 40 more caption styles are in **[Hop Studio](https://vibha.is/ai-video-studio?source=captions-repo)**, the AI video editing studio that runs inside Claude.
 - iPhone HDR videos can look washed out. Export as SDR first, or set Settings > Camera > Formats > Most Compatible.
-- Free to use, MIT licence. A tag when you post is always appreciated 💛
+- Free to use in your own videos, including paid client work. Not for resale (see Licence below). A tag when you post is always appreciated 💛
 
 ## Edit videos with Claude: the Hop Studio family
 
@@ -74,3 +74,13 @@ Free tools:
 - **[Free video editing masterclass](https://vibha.is/free-masterclass?source=caption-styles-repo)**: set up your editing studio in Claude with me
 
 New effects every week on Instagram: [@vibha.in.progress](https://instagram.com/vibha.in.progress)
+
+## Licence: free to use, not to resell
+
+- ✅ Use the caption styles in your own videos, including paid client and brand work
+- ✅ Change them for your own edits
+- ❌ Don't sell them, repackage them, or build them into a product, course, template pack, plugin or app that competes with this pack or with Hop Studio
+
+This covers every caption style in this repo, including the ones published before 28 November 2026. None of them are for resale.
+
+Licence: [PolyForm Shield 1.0.0](https://polyformproject.org/licenses/shield/1.0.0), full text in [`LICENSE`](LICENSE). Want to use the styles inside something you sell? Message me on Instagram first: [@vibha.in.progress](https://instagram.com/vibha.in.progress)
