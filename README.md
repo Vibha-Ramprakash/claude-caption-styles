@@ -58,7 +58,7 @@ Open `index.html` in Chrome. All 7 play side by side. Click **Choose video** and
 
 - This is the starter pack: captions sit on top of your video. Words behind your head, liquid glass and text on the walls of your room are coming to **[Hop](https://hopstudio.app/?source=captions-repo)**. Join the waitlist to get them first.
 - iPhone HDR videos can look washed out. Export as SDR first, or set Settings > Camera > Formats > Most Compatible.
-- Free to use in your own videos, including paid client work. Not for resale (see Licence below). A tag when you post is always appreciated 💛
+- Free for your own personal videos. Not for client, brand or other commercial work, and not for resale (see Licence below). A tag when you post is always appreciated 💛
 
 ## Edit videos with Claude: free tools from Hop
 
@@ -76,12 +76,13 @@ Free tools:
 
 New effects every week on Instagram: [@vibha.in.progress](https://instagram.com/vibha.in.progress)
 
-## Licence: free to use, not to resell
+## Licence: personal use only
 
-- ✅ Use the caption styles in your own videos, including paid client and brand work
+- ✅ Use the caption styles in your own personal, non-commercial videos
 - ✅ Change them for your own edits
-- ❌ Don't sell them, repackage them, or build them into a product, course, template pack, plugin or app that competes with this pack or with Hop Studio
+- ❌ No commercial use: not for paid client or brand work
+- ❌ Don't sell them, repackage them, republish them as your own, or put them inside a product, course, template pack, plugin or app
 
-This covers every caption style in this repo, including the ones published before 28 November 2026. None of them are for resale.
+This covers every caption style in this repo, including the ones published earlier.
 
-Licence: [PolyForm Shield 1.0.0](https://polyformproject.org/licenses/shield/1.0.0), full text in [`LICENSE`](LICENSE). Want to use the styles inside something you sell? Message me on Instagram first: [@vibha.in.progress](https://instagram.com/vibha.in.progress)
+Licence: [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), full text in [`LICENSE`](LICENSE) (the licence text is what counts). Want to use the styles in paid work or inside something you sell? Message me on Instagram first: [@vibha.in.progress](https://instagram.com/vibha.in.progress)
